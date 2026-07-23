@@ -11,3 +11,10 @@ console.log("============================");
 const result = cuthalf(2040);
 
 console.log("value "+ result)
+
+
+
+
+
+
+
